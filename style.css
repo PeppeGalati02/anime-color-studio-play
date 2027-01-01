@@ -5,3 +5,5 @@
 [hidden]{display:none!important}
 
 .card .atlas-thumb{width:50px;height:66px;object-fit:contain;flex:none;border-radius:6px;background:#fff}
+
+.card.locked-card{opacity:.55;cursor:not-allowed;border:1px dashed var(--line);filter:saturate(.6)}.card.locked-card .done{color:#d6b7e9}.card.locked-card:active{transform:none}.next-playable{font-size:12px;padding:5px 8px;min-height:32px;margin-top:8px}.next-playable[hidden]{display:none}
