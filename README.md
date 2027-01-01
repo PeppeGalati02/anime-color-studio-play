@@ -1,1 +1,1 @@
-Anime Color Studio — 300 tavole, gioco pubblico. Salvataggi locali sul dispositivo. Accesso cloud in collaudo.
+Anime Color Studio — 300 tavole, gioco pubblico. Salvataggi locali e sincronizzazione Google tramite Firebase Spark. Regole Firestore versionate in firestore.rules. Accesso ospite separato; senza account non viene caricato alcun disegno.

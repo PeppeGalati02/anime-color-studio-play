@@ -1,0 +1,45 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function own(uid) { return request.auth != null && request.auth.uid == uid && request.auth.token.firebase.sign_in_provider == 'google.com'; }
+    function slot(level) { return level.matches('^([1-9]|[1-9][0-9]|[12][0-9]{2}|300)$'); }
+    function hues(n) {
+      let b = (n - 1) * 8;
+      return b < 299 ? 1 : b < 598 ? 3 : b < 897 ? 4 : b < 1196 ? 3 : b < 1495 ? 4 : b < 1794 ? 5 : b < 2093 ? 6 : 7;
+    }
+    function done(d,n) { return (d.percent - 20) * 598 + 299 >= 148 * (n - 1) && d.colors >= hues(n); }
+    function unlocked(uid,level) {
+      return int(level) == 1 || get(/databases/$(database)/documents/users/$(uid)/levels/$(string(int(level)-1))).data.complete == true;
+    }
+    function meta(d,level) {
+      return d.keys().hasOnly(['id','level','w','h','percent','colors','complete','revision','bytes','updatedAt']) &&
+        d.id is string && d.id.matches('^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$') && !d.id.matches('^import-.*$') &&
+        d.level is int && d.level == int(level) &&
+        d.w is int && d.w >= 1 && d.w <= 2048 && d.h is int && d.h >= 1 && d.h <= 2048 &&
+        d.percent is int && d.percent >= 0 && d.percent <= 100 && d.colors is int && d.colors >= 0 && d.colors <= 64 &&
+        d.complete is bool && d.revision is int && d.revision >= 1 && d.revision <= 1000000000 &&
+        d.bytes is int && d.bytes >= 1 && d.bytes <= 2097152 && d.updatedAt == request.time;
+    }
+    function part(c,r) { return c.keys().hasOnly(['revision','data']) && c.revision == r && c.data is bytes && c.data.size() <= 524288; }
+    function chunks(uid,level,d) {
+      let a = getAfter(/databases/$(database)/documents/users/$(uid)/levels/$(level)/chunks/0).data;
+      let b = getAfter(/databases/$(database)/documents/users/$(uid)/levels/$(level)/chunks/1).data;
+      let c = getAfter(/databases/$(database)/documents/users/$(uid)/levels/$(level)/chunks/2).data;
+      let e = getAfter(/databases/$(database)/documents/users/$(uid)/levels/$(level)/chunks/3).data;
+      return part(a,d.revision) && part(b,d.revision) && part(c,d.revision) && part(e,d.revision) && a.data.size()+b.data.size()+c.data.size()+e.data.size()==d.bytes;
+    }
+    match /users/{uid}/levels/{level} {
+      allow list: if own(uid);
+      allow get: if own(uid) && slot(level);
+      allow create: if own(uid) && slot(level) && unlocked(uid,level) && meta(request.resource.data,level) && request.resource.data.revision == 1 && (!request.resource.data.complete || done(request.resource.data,int(level))) && chunks(uid,level,request.resource.data);
+      allow update: if own(uid) && slot(level) && unlocked(uid,level) && meta(request.resource.data,level) && request.resource.data.id == resource.data.id && request.resource.data.revision == resource.data.revision+1 && (resource.data.complete ? request.resource.data.complete : (!request.resource.data.complete || done(request.resource.data,int(level)))) && chunks(uid,level,request.resource.data);
+      allow delete: if false;
+      match /chunks/{chunk} {
+        allow get: if own(uid) && slot(level) && chunk in ['0','1','2','3'];
+        allow list, delete: if false;
+        allow create,update: if own(uid) && slot(level) && chunk in ['0','1','2','3'] && part(request.resource.data,getAfter(/databases/$(database)/documents/users/$(uid)/levels/$(level)).data.revision) && getAfter(/databases/$(database)/documents/users/$(uid)/levels/$(level)).data.updatedAt == request.time;
+      }
+    }
+    match /{document=**} { allow read,write: if false; }
+  }
+}
