@@ -1,0 +1,3350 @@
+[
+  {
+    "id": "luffy",
+    "name": "Monkey D. Luffy",
+    "series": "One Piece",
+    "url": "assets/luffy.png"
+  },
+  {
+    "id": "levi",
+    "name": "Levi Ackerman",
+    "series": "Attack on Titan",
+    "url": "assets/levi.png"
+  },
+  {
+    "id": "kirito",
+    "name": "Kirito",
+    "series": "Sword Art Online",
+    "url": "assets/kirito.png"
+  },
+  {
+    "id": "naruto",
+    "name": "Naruto Uzumaki",
+    "series": "Naruto",
+    "url": "assets/naruto.png"
+  },
+  {
+    "id": "goku",
+    "name": "Son Goku",
+    "series": "Dragon Ball",
+    "url": "assets/goku.png"
+  },
+  {
+    "id": "tanjiro",
+    "name": "Tanjiro Kamado",
+    "series": "Demon Slayer",
+    "url": "assets/tanjiro.png"
+  },
+  {
+    "id": "zoro",
+    "name": "Roronoa Zoro",
+    "series": "One Piece",
+    "url": "assets/zoro.png"
+  },
+  {
+    "id": "nami",
+    "name": "Nami",
+    "series": "One Piece",
+    "url": "assets/nami.png"
+  },
+  {
+    "id": "chopper",
+    "name": "Tony Tony Chopper",
+    "series": "One Piece",
+    "url": "assets/chopper.png"
+  },
+  {
+    "id": "sanji",
+    "name": "Sanji",
+    "series": "One Piece",
+    "url": "assets/sanji.png"
+  },
+  {
+    "id": "robin",
+    "name": "Nico Robin",
+    "series": "One Piece",
+    "url": "assets/robin.png"
+  },
+  {
+    "id": "law",
+    "name": "Trafalgar Law",
+    "series": "One Piece",
+    "url": "assets/law.png"
+  },
+  {
+    "id": "eren",
+    "name": "Eren Yeager",
+    "series": "Attack on Titan",
+    "url": "assets/eren.png"
+  },
+  {
+    "id": "mikasa",
+    "name": "Mikasa Ackerman",
+    "series": "Attack on Titan",
+    "url": "assets/mikasa.png"
+  },
+  {
+    "id": "armin",
+    "name": "Armin Arlert",
+    "series": "Attack on Titan",
+    "url": "assets/armin.png"
+  },
+  {
+    "id": "hange",
+    "name": "Hange Zoe",
+    "series": "Attack on Titan",
+    "url": "assets/hange.png"
+  },
+  {
+    "id": "erwin",
+    "name": "Erwin Smith",
+    "series": "Attack on Titan",
+    "url": "assets/erwin.png"
+  },
+  {
+    "id": "sasha",
+    "name": "Sasha Blouse",
+    "series": "Attack on Titan",
+    "url": "assets/sasha.png"
+  },
+  {
+    "id": "asuna",
+    "name": "Asuna Yuuki",
+    "series": "Sword Art Online",
+    "url": "assets/asuna.png"
+  },
+  {
+    "id": "sinon",
+    "name": "Sinon",
+    "series": "Sword Art Online",
+    "url": "assets/sinon.png"
+  },
+  {
+    "id": "leafa",
+    "name": "Leafa",
+    "series": "Sword Art Online",
+    "url": "assets/leafa.png"
+  },
+  {
+    "id": "silica",
+    "name": "Silica",
+    "series": "Sword Art Online",
+    "url": "assets/silica.png"
+  },
+  {
+    "id": "lisbeth",
+    "name": "Lisbeth",
+    "series": "Sword Art Online",
+    "url": "assets/lisbeth.png"
+  },
+  {
+    "id": "alice",
+    "name": "Alice Zuberg",
+    "series": "Sword Art Online",
+    "url": "assets/alice.png"
+  },
+  {
+    "id": "sasuke",
+    "name": "Sasuke Uchiha",
+    "series": "Naruto",
+    "url": "assets/sasuke.png"
+  },
+  {
+    "id": "sakura",
+    "name": "Sakura Haruno",
+    "series": "Naruto",
+    "url": "assets/sakura.png"
+  },
+  {
+    "id": "kakashi",
+    "name": "Kakashi Hatake",
+    "series": "Naruto",
+    "url": "assets/kakashi.png"
+  },
+  {
+    "id": "hinata",
+    "name": "Hinata Hyuga",
+    "series": "Naruto",
+    "url": "assets/hinata.png"
+  },
+  {
+    "id": "gaara",
+    "name": "Gaara",
+    "series": "Naruto",
+    "url": "assets/gaara.png"
+  },
+  {
+    "id": "itachi",
+    "name": "Itachi Uchiha",
+    "series": "Naruto",
+    "url": "assets/itachi.png"
+  },
+  {
+    "id": "vegeta",
+    "name": "Vegeta",
+    "series": "Dragon Ball",
+    "url": "assets/vegeta.png"
+  },
+  {
+    "id": "gohan",
+    "name": "Son Gohan",
+    "series": "Dragon Ball",
+    "url": "assets/gohan.png"
+  },
+  {
+    "id": "piccolo",
+    "name": "Piccolo",
+    "series": "Dragon Ball",
+    "url": "assets/piccolo.png"
+  },
+  {
+    "id": "trunks",
+    "name": "Trunks",
+    "series": "Dragon Ball",
+    "url": "assets/trunks.png"
+  },
+  {
+    "id": "bulma",
+    "name": "Bulma",
+    "series": "Dragon Ball",
+    "url": "assets/bulma.png"
+  },
+  {
+    "id": "krillin",
+    "name": "Krillin",
+    "series": "Dragon Ball",
+    "url": "assets/krillin.png"
+  },
+  {
+    "id": "nezuko",
+    "name": "Nezuko Kamado",
+    "series": "Demon Slayer",
+    "url": "assets/nezuko.png"
+  },
+  {
+    "id": "zenitsu",
+    "name": "Zenitsu Agatsuma",
+    "series": "Demon Slayer",
+    "url": "assets/zenitsu.png"
+  },
+  {
+    "id": "inosuke",
+    "name": "Inosuke Hashibira",
+    "series": "Demon Slayer",
+    "url": "assets/inosuke.png"
+  },
+  {
+    "id": "rengoku",
+    "name": "Kyojuro Rengoku",
+    "series": "Demon Slayer",
+    "url": "assets/rengoku.png"
+  },
+  {
+    "id": "shinobu",
+    "name": "Shinobu Kocho",
+    "series": "Demon Slayer",
+    "url": "assets/shinobu.png"
+  },
+  {
+    "id": "giyu",
+    "name": "Giyu Tomioka",
+    "series": "Demon Slayer",
+    "url": "assets/giyu.png"
+  },
+  {
+    "id": "one-piece-01-01",
+    "name": "Luffy: braccia elastiche",
+    "series": "One Piece",
+    "url": "assets/atlas-01-01.png",
+    "crop": {
+      "x": 6,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "one-piece-01-02",
+    "name": "Zoro: allenamento",
+    "series": "One Piece",
+    "url": "assets/atlas-01-01.png",
+    "crop": {
+      "x": 606,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "one-piece-01-03",
+    "name": "Nami: carta nautica",
+    "series": "One Piece",
+    "url": "assets/atlas-01-01.png",
+    "crop": {
+      "x": 1206,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "one-piece-01-04",
+    "name": "Usopp: fionda",
+    "series": "One Piece",
+    "url": "assets/atlas-01-01.png",
+    "crop": {
+      "x": 1806,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "one-piece-01-05",
+    "name": "Sanji: cucina",
+    "series": "One Piece",
+    "url": "assets/atlas-01-01.png",
+    "crop": {
+      "x": 6,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "one-piece-01-06",
+    "name": "Chopper: medicina",
+    "series": "One Piece",
+    "url": "assets/atlas-01-01.png",
+    "crop": {
+      "x": 606,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "one-piece-01-07",
+    "name": "Robin: archeologia",
+    "series": "One Piece",
+    "url": "assets/atlas-01-01.png",
+    "crop": {
+      "x": 1206,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "one-piece-01-08",
+    "name": "Franky: riparazioni",
+    "series": "One Piece",
+    "url": "assets/atlas-01-01.png",
+    "crop": {
+      "x": 1806,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "one-piece-01-09",
+    "name": "Brook: violino",
+    "series": "One Piece",
+    "url": "assets/atlas-01-01.png",
+    "crop": {
+      "x": 6,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "one-piece-01-10",
+    "name": "Jinbe: onda",
+    "series": "One Piece",
+    "url": "assets/atlas-01-01.png",
+    "crop": {
+      "x": 606,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "one-piece-01-11",
+    "name": "Ace: fiamme",
+    "series": "One Piece",
+    "url": "assets/atlas-01-01.png",
+    "crop": {
+      "x": 1206,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "one-piece-01-12",
+    "name": "Sabo: tubo",
+    "series": "One Piece",
+    "url": "assets/atlas-01-01.png",
+    "crop": {
+      "x": 1806,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "one-piece-02-01",
+    "name": "Shanks: ancora",
+    "series": "One Piece",
+    "url": "assets/atlas-01-02.png",
+    "crop": {
+      "x": 6,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "one-piece-02-02",
+    "name": "Buggy: giocoliere",
+    "series": "One Piece",
+    "url": "assets/atlas-01-02.png",
+    "crop": {
+      "x": 606,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "one-piece-02-03",
+    "name": "Boa Hancock",
+    "series": "One Piece",
+    "url": "assets/atlas-01-02.png",
+    "crop": {
+      "x": 1206,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "one-piece-02-04",
+    "name": "Yamato",
+    "series": "One Piece",
+    "url": "assets/atlas-01-02.png",
+    "crop": {
+      "x": 1806,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "one-piece-02-05",
+    "name": "Mihawk",
+    "series": "One Piece",
+    "url": "assets/atlas-01-02.png",
+    "crop": {
+      "x": 6,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "one-piece-02-06",
+    "name": "Law: ROOM",
+    "series": "One Piece",
+    "url": "assets/atlas-01-02.png",
+    "crop": {
+      "x": 606,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "one-piece-02-07",
+    "name": "Kid",
+    "series": "One Piece",
+    "url": "assets/atlas-01-02.png",
+    "crop": {
+      "x": 1206,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "one-piece-02-08",
+    "name": "Killer",
+    "series": "One Piece",
+    "url": "assets/atlas-01-02.png",
+    "crop": {
+      "x": 1806,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "one-piece-02-09",
+    "name": "Smoker: moto",
+    "series": "One Piece",
+    "url": "assets/atlas-01-02.png",
+    "crop": {
+      "x": 6,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "one-piece-02-10",
+    "name": "Tashigi",
+    "series": "One Piece",
+    "url": "assets/atlas-01-02.png",
+    "crop": {
+      "x": 606,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "one-piece-02-11",
+    "name": "Crocodile",
+    "series": "One Piece",
+    "url": "assets/atlas-01-02.png",
+    "crop": {
+      "x": 1206,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "one-piece-02-12",
+    "name": "Doflamingo",
+    "series": "One Piece",
+    "url": "assets/atlas-01-02.png",
+    "crop": {
+      "x": 1806,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "one-piece-03-01",
+    "name": "Luffy Gear Fifth",
+    "series": "One Piece",
+    "url": "assets/atlas-01-03.png",
+    "crop": {
+      "x": 6,
+      "y": 38,
+      "w": 588,
+      "h": 523
+    }
+  },
+  {
+    "id": "one-piece-03-02",
+    "name": "Luffy: corsa",
+    "series": "One Piece",
+    "url": "assets/atlas-01-03.png",
+    "crop": {
+      "x": 606,
+      "y": 31,
+      "w": 588,
+      "h": 537
+    }
+  },
+  {
+    "id": "one-piece-03-03",
+    "name": "Zoro: riposo",
+    "series": "One Piece",
+    "url": "assets/atlas-01-03.png",
+    "crop": {
+      "x": 1206,
+      "y": 27,
+      "w": 588,
+      "h": 545
+    }
+  },
+  {
+    "id": "one-piece-03-04",
+    "name": "Zoro: tre spade",
+    "series": "One Piece",
+    "url": "assets/atlas-01-03.png",
+    "crop": {
+      "x": 1806,
+      "y": 39,
+      "w": 588,
+      "h": 522
+    }
+  },
+  {
+    "id": "one-piece-03-05",
+    "name": "Nami: Clima-Tact",
+    "series": "One Piece",
+    "url": "assets/atlas-01-03.png",
+    "crop": {
+      "x": 6,
+      "y": 651,
+      "w": 588,
+      "h": 498
+    }
+  },
+  {
+    "id": "one-piece-03-06",
+    "name": "Usopp: munizioni",
+    "series": "One Piece",
+    "url": "assets/atlas-01-03.png",
+    "crop": {
+      "x": 606,
+      "y": 644,
+      "w": 588,
+      "h": 512
+    }
+  },
+  {
+    "id": "one-piece-03-07",
+    "name": "Chopper: trasformazione",
+    "series": "One Piece",
+    "url": "assets/atlas-01-03.png",
+    "crop": {
+      "x": 1206,
+      "y": 640,
+      "w": 588,
+      "h": 519
+    }
+  },
+  {
+    "id": "one-piece-03-08",
+    "name": "Sanji: calcio",
+    "series": "One Piece",
+    "url": "assets/atlas-01-03.png",
+    "crop": {
+      "x": 1806,
+      "y": 651,
+      "w": 588,
+      "h": 497
+    }
+  },
+  {
+    "id": "one-piece-03-09",
+    "name": "Robin: fioritura",
+    "series": "One Piece",
+    "url": "assets/atlas-01-03.png",
+    "crop": {
+      "x": 6,
+      "y": 1238,
+      "w": 588,
+      "h": 523
+    }
+  },
+  {
+    "id": "one-piece-03-10",
+    "name": "Franky: occhiali",
+    "series": "One Piece",
+    "url": "assets/atlas-01-03.png",
+    "crop": {
+      "x": 606,
+      "y": 1231,
+      "w": 588,
+      "h": 537
+    }
+  },
+  {
+    "id": "one-piece-03-11",
+    "name": "Brook: tè",
+    "series": "One Piece",
+    "url": "assets/atlas-01-03.png",
+    "crop": {
+      "x": 1206,
+      "y": 1227,
+      "w": 588,
+      "h": 545
+    }
+  },
+  {
+    "id": "one-piece-03-12",
+    "name": "Jinbe: karate",
+    "series": "One Piece",
+    "url": "assets/atlas-01-03.png",
+    "crop": {
+      "x": 1806,
+      "y": 1239,
+      "w": 588,
+      "h": 522
+    }
+  },
+  {
+    "id": "one-piece-04-01",
+    "name": "Vivi e Karoo",
+    "series": "One Piece",
+    "url": "assets/atlas-01-04.png",
+    "crop": {
+      "x": 6,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "one-piece-04-02",
+    "name": "Bartolomeo",
+    "series": "One Piece",
+    "url": "assets/atlas-01-04.png",
+    "crop": {
+      "x": 606,
+      "y": 33,
+      "w": 588,
+      "h": 534
+    }
+  },
+  {
+    "id": "one-piece-04-03",
+    "name": "Cavendish",
+    "series": "One Piece",
+    "url": "assets/atlas-01-04.png",
+    "crop": {
+      "x": 1206,
+      "y": 34,
+      "w": 588,
+      "h": 531
+    }
+  },
+  {
+    "id": "one-piece-04-04",
+    "name": "Perona",
+    "series": "One Piece",
+    "url": "assets/atlas-01-04.png",
+    "crop": {
+      "x": 1806,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "one-piece-04-05",
+    "name": "Carrot",
+    "series": "One Piece",
+    "url": "assets/atlas-01-04.png",
+    "crop": {
+      "x": 6,
+      "y": 646,
+      "w": 588,
+      "h": 507
+    }
+  },
+  {
+    "id": "one-piece-04-06",
+    "name": "Marco la Fenice",
+    "series": "One Piece",
+    "url": "assets/atlas-01-04.png",
+    "crop": {
+      "x": 606,
+      "y": 640,
+      "w": 588,
+      "h": 519
+    }
+  },
+  {
+    "id": "one-piece-04-07",
+    "name": "Barbabianca",
+    "series": "One Piece",
+    "url": "assets/atlas-01-04.png",
+    "crop": {
+      "x": 1206,
+      "y": 642,
+      "w": 588,
+      "h": 516
+    }
+  },
+  {
+    "id": "attack-on-titan-01-01",
+    "name": "Eren: manovra tridimensionale",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-01.png",
+    "crop": {
+      "x": 6,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "attack-on-titan-01-02",
+    "name": "Mikasa: sciarpa",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-01.png",
+    "crop": {
+      "x": 606,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "attack-on-titan-01-03",
+    "name": "Armin: mappa",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-01.png",
+    "crop": {
+      "x": 1206,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "attack-on-titan-01-04",
+    "name": "Levi: pulizie",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-01.png",
+    "crop": {
+      "x": 1806,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "attack-on-titan-01-05",
+    "name": "Hange: ricerca",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-01.png",
+    "crop": {
+      "x": 6,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "attack-on-titan-01-06",
+    "name": "Erwin: cavallo",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-01.png",
+    "crop": {
+      "x": 606,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "attack-on-titan-01-07",
+    "name": "Sasha: arco",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-01.png",
+    "crop": {
+      "x": 1206,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "attack-on-titan-01-08",
+    "name": "Connie Springer",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-01.png",
+    "crop": {
+      "x": 1806,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "attack-on-titan-01-09",
+    "name": "Jean Kirstein",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-01.png",
+    "crop": {
+      "x": 6,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "attack-on-titan-01-10",
+    "name": "Historia Reiss",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-01.png",
+    "crop": {
+      "x": 606,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "attack-on-titan-01-11",
+    "name": "Ymir",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-01.png",
+    "crop": {
+      "x": 1206,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "attack-on-titan-01-12",
+    "name": "Reiner Braun",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-01.png",
+    "crop": {
+      "x": 1806,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "attack-on-titan-02-01",
+    "name": "Annie Leonhart",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-02.png",
+    "crop": {
+      "x": 6,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "attack-on-titan-02-02",
+    "name": "Bertholdt Hoover",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-02.png",
+    "crop": {
+      "x": 606,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "attack-on-titan-02-03",
+    "name": "Pieck Finger",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-02.png",
+    "crop": {
+      "x": 1206,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "attack-on-titan-02-04",
+    "name": "Porco Galliard",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-02.png",
+    "crop": {
+      "x": 1806,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "attack-on-titan-02-05",
+    "name": "Zeke Yeager",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-02.png",
+    "crop": {
+      "x": 6,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "attack-on-titan-02-06",
+    "name": "Falco Grice",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-02.png",
+    "crop": {
+      "x": 606,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "attack-on-titan-02-07",
+    "name": "Gabi Braun",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-02.png",
+    "crop": {
+      "x": 1206,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "attack-on-titan-02-08",
+    "name": "Hitch Dreyse",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-02.png",
+    "crop": {
+      "x": 1806,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "attack-on-titan-02-09",
+    "name": "Marco Bott",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-02.png",
+    "crop": {
+      "x": 6,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "attack-on-titan-02-10",
+    "name": "Moblit Berner",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-02.png",
+    "crop": {
+      "x": 606,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "attack-on-titan-02-11",
+    "name": "Petra Ral",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-02.png",
+    "crop": {
+      "x": 1206,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "attack-on-titan-02-12",
+    "name": "Kenny Ackerman",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-02.png",
+    "crop": {
+      "x": 1806,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "attack-on-titan-03-01",
+    "name": "Gigante d'attacco",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-03.png",
+    "crop": {
+      "x": 6,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "attack-on-titan-03-02",
+    "name": "Gigante mascella",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-03.png",
+    "crop": {
+      "x": 606,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "attack-on-titan-03-03",
+    "name": "Gigante corazzato",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-03.png",
+    "crop": {
+      "x": 1206,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "attack-on-titan-03-04",
+    "name": "Gigante femmina",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-03.png",
+    "crop": {
+      "x": 1806,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "attack-on-titan-03-05",
+    "name": "Gigante colossale",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-03.png",
+    "crop": {
+      "x": 6,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "attack-on-titan-03-06",
+    "name": "Gigante bestia",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-03.png",
+    "crop": {
+      "x": 606,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "attack-on-titan-03-07",
+    "name": "Gigante carro",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-03.png",
+    "crop": {
+      "x": 1206,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "attack-on-titan-03-08",
+    "name": "Gigante martello",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-03.png",
+    "crop": {
+      "x": 1806,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "attack-on-titan-03-09",
+    "name": "Gigante fondatore",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-03.png",
+    "crop": {
+      "x": 6,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "attack-on-titan-03-10",
+    "name": "Eren: addestramento",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-03.png",
+    "crop": {
+      "x": 606,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "attack-on-titan-03-11",
+    "name": "Mikasa: tetti",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-03.png",
+    "crop": {
+      "x": 1206,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "attack-on-titan-03-12",
+    "name": "Levi: acrobazia",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-03.png",
+    "crop": {
+      "x": 1806,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "attack-on-titan-04-01",
+    "name": "Armin: oceano",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-04.png",
+    "crop": {
+      "x": 6,
+      "y": 38,
+      "w": 588,
+      "h": 523
+    }
+  },
+  {
+    "id": "attack-on-titan-04-02",
+    "name": "Sasha: patate",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-04.png",
+    "crop": {
+      "x": 606,
+      "y": 27,
+      "w": 588,
+      "h": 545
+    }
+  },
+  {
+    "id": "attack-on-titan-04-03",
+    "name": "Erwin: carica",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-04.png",
+    "crop": {
+      "x": 1206,
+      "y": 35,
+      "w": 588,
+      "h": 530
+    }
+  },
+  {
+    "id": "attack-on-titan-04-04",
+    "name": "Hange: occhiali",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-04.png",
+    "crop": {
+      "x": 1806,
+      "y": 35,
+      "w": 588,
+      "h": 529
+    }
+  },
+  {
+    "id": "attack-on-titan-04-05",
+    "name": "Historia: giardino",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-04.png",
+    "crop": {
+      "x": 6,
+      "y": 648,
+      "w": 588,
+      "h": 504
+    }
+  },
+  {
+    "id": "attack-on-titan-04-06",
+    "name": "Levi: tè",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-04.png",
+    "crop": {
+      "x": 606,
+      "y": 637,
+      "w": 588,
+      "h": 525
+    }
+  },
+  {
+    "id": "attack-on-titan-04-07",
+    "name": "Eren e Mikasa bambini",
+    "series": "Attack on Titan",
+    "url": "assets/atlas-02-04.png",
+    "crop": {
+      "x": 1206,
+      "y": 644,
+      "w": 588,
+      "h": 511
+    }
+  },
+  {
+    "id": "sword-art-online-01-01",
+    "name": "Kirito: doppie spade",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-01.png",
+    "crop": {
+      "x": 6,
+      "y": 39,
+      "w": 588,
+      "h": 522
+    }
+  },
+  {
+    "id": "sword-art-online-01-02",
+    "name": "Asuna: stocco",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-01.png",
+    "crop": {
+      "x": 606,
+      "y": 35,
+      "w": 588,
+      "h": 529
+    }
+  },
+  {
+    "id": "sword-art-online-01-03",
+    "name": "Sinon: fucile",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-01.png",
+    "crop": {
+      "x": 1206,
+      "y": 39,
+      "w": 588,
+      "h": 522
+    }
+  },
+  {
+    "id": "sword-art-online-01-04",
+    "name": "Leafa: ali",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-01.png",
+    "crop": {
+      "x": 1806,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "sword-art-online-01-05",
+    "name": "Silica e Pina",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-01.png",
+    "crop": {
+      "x": 6,
+      "y": 641,
+      "w": 588,
+      "h": 517
+    }
+  },
+  {
+    "id": "sword-art-online-01-06",
+    "name": "Lisbeth: forgia",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-01.png",
+    "crop": {
+      "x": 606,
+      "y": 638,
+      "w": 588,
+      "h": 524
+    }
+  },
+  {
+    "id": "sword-art-online-01-07",
+    "name": "Alice: spada dorata",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-01.png",
+    "crop": {
+      "x": 1206,
+      "y": 641,
+      "w": 588,
+      "h": 517
+    }
+  },
+  {
+    "id": "sword-art-online-01-08",
+    "name": "Eugeo",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-01.png",
+    "crop": {
+      "x": 1806,
+      "y": 642,
+      "w": 588,
+      "h": 516
+    }
+  },
+  {
+    "id": "sword-art-online-01-09",
+    "name": "Yui",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-01.png",
+    "crop": {
+      "x": 6,
+      "y": 1237,
+      "w": 588,
+      "h": 525
+    }
+  },
+  {
+    "id": "sword-art-online-01-10",
+    "name": "Klein",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-01.png",
+    "crop": {
+      "x": 606,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "sword-art-online-01-11",
+    "name": "Agil",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-01.png",
+    "crop": {
+      "x": 1206,
+      "y": 1237,
+      "w": 588,
+      "h": 525
+    }
+  },
+  {
+    "id": "sword-art-online-01-12",
+    "name": "Sachi",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-01.png",
+    "crop": {
+      "x": 1806,
+      "y": 1238,
+      "w": 588,
+      "h": 524
+    }
+  },
+  {
+    "id": "sword-art-online-02-01",
+    "name": "Yuuki Konno",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-02.png",
+    "crop": {
+      "x": 6,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "sword-art-online-02-02",
+    "name": "Yuna",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-02.png",
+    "crop": {
+      "x": 606,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "sword-art-online-02-03",
+    "name": "Eiji",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-02.png",
+    "crop": {
+      "x": 1206,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "sword-art-online-02-04",
+    "name": "Argo",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-02.png",
+    "crop": {
+      "x": 1806,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "sword-art-online-02-05",
+    "name": "Heathcliff",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-02.png",
+    "crop": {
+      "x": 6,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "sword-art-online-02-06",
+    "name": "Kizmel",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-02.png",
+    "crop": {
+      "x": 606,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "sword-art-online-02-07",
+    "name": "Bercouli",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-02.png",
+    "crop": {
+      "x": 1206,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "sword-art-online-02-08",
+    "name": "Fanatio",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-02.png",
+    "crop": {
+      "x": 1806,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "sword-art-online-02-09",
+    "name": "Cardinal",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-02.png",
+    "crop": {
+      "x": 6,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "sword-art-online-02-10",
+    "name": "Quinella",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-02.png",
+    "crop": {
+      "x": 606,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "sword-art-online-02-11",
+    "name": "Suguha: kendo",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-02.png",
+    "crop": {
+      "x": 1206,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "sword-art-online-02-12",
+    "name": "Kirito: Gun Gale Online",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-02.png",
+    "crop": {
+      "x": 1806,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "sword-art-online-03-01",
+    "name": "Kirito: cristallo",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-03.png",
+    "crop": {
+      "x": 6,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "sword-art-online-03-02",
+    "name": "Asuna: lago",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-03.png",
+    "crop": {
+      "x": 606,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "sword-art-online-03-03",
+    "name": "Sinon: tetto",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-03.png",
+    "crop": {
+      "x": 1206,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "sword-art-online-03-04",
+    "name": "Leafa: magia",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-03.png",
+    "crop": {
+      "x": 1806,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "sword-art-online-03-05",
+    "name": "Silica: danza",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-03.png",
+    "crop": {
+      "x": 6,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "sword-art-online-03-06",
+    "name": "Lisbeth: spada",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-03.png",
+    "crop": {
+      "x": 606,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "sword-art-online-03-07",
+    "name": "Alice: drago",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-03.png",
+    "crop": {
+      "x": 1206,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "sword-art-online-03-08",
+    "name": "Eugeo: albero",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-03.png",
+    "crop": {
+      "x": 1806,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "sword-art-online-03-09",
+    "name": "Yui: bolle",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-03.png",
+    "crop": {
+      "x": 6,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "sword-art-online-03-10",
+    "name": "Klein: foresta",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-03.png",
+    "crop": {
+      "x": 606,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "sword-art-online-03-11",
+    "name": "Agil: negozio",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-03.png",
+    "crop": {
+      "x": 1206,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "sword-art-online-03-12",
+    "name": "Yuuki: lama",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-03.png",
+    "crop": {
+      "x": 1806,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "sword-art-online-04-01",
+    "name": "Kirito e Asuna",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-04.png",
+    "crop": {
+      "x": 6,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "sword-art-online-04-02",
+    "name": "Kirito e Eugeo",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-04.png",
+    "crop": {
+      "x": 606,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "sword-art-online-04-03",
+    "name": "Asuna e Yui",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-04.png",
+    "crop": {
+      "x": 1206,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "sword-art-online-04-04",
+    "name": "Silica e Lisbeth",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-04.png",
+    "crop": {
+      "x": 1806,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "sword-art-online-04-05",
+    "name": "Sinon e Leafa",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-04.png",
+    "crop": {
+      "x": 6,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "sword-art-online-04-06",
+    "name": "Alice ed Eugeo",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-04.png",
+    "crop": {
+      "x": 606,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "sword-art-online-04-07",
+    "name": "Kirito e Aincrad",
+    "series": "Sword Art Online",
+    "url": "assets/atlas-03-04.png",
+    "crop": {
+      "x": 1206,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "naruto-01-01",
+    "name": "Naruto: Rasengan",
+    "series": "Naruto",
+    "url": "assets/atlas-04-01.png",
+    "crop": {
+      "x": 6,
+      "y": 39,
+      "w": 588,
+      "h": 522
+    }
+  },
+  {
+    "id": "naruto-01-02",
+    "name": "Sasuke: Chidori",
+    "series": "Naruto",
+    "url": "assets/atlas-04-01.png",
+    "crop": {
+      "x": 606,
+      "y": 36,
+      "w": 588,
+      "h": 528
+    }
+  },
+  {
+    "id": "naruto-01-03",
+    "name": "Sakura: allenamento",
+    "series": "Naruto",
+    "url": "assets/atlas-04-01.png",
+    "crop": {
+      "x": 1206,
+      "y": 40,
+      "w": 588,
+      "h": 519
+    }
+  },
+  {
+    "id": "naruto-01-04",
+    "name": "Kakashi: libro",
+    "series": "Naruto",
+    "url": "assets/atlas-04-01.png",
+    "crop": {
+      "x": 1806,
+      "y": 40,
+      "w": 588,
+      "h": 519
+    }
+  },
+  {
+    "id": "naruto-01-05",
+    "name": "Hinata: pugno gentile",
+    "series": "Naruto",
+    "url": "assets/atlas-04-01.png",
+    "crop": {
+      "x": 6,
+      "y": 638,
+      "w": 588,
+      "h": 524
+    }
+  },
+  {
+    "id": "naruto-01-06",
+    "name": "Gaara: sabbia",
+    "series": "Naruto",
+    "url": "assets/atlas-04-01.png",
+    "crop": {
+      "x": 606,
+      "y": 635,
+      "w": 588,
+      "h": 529
+    }
+  },
+  {
+    "id": "naruto-01-07",
+    "name": "Itachi: corvi",
+    "series": "Naruto",
+    "url": "assets/atlas-04-01.png",
+    "crop": {
+      "x": 1206,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "naruto-01-08",
+    "name": "Shikamaru",
+    "series": "Naruto",
+    "url": "assets/atlas-04-01.png",
+    "crop": {
+      "x": 1806,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "naruto-01-09",
+    "name": "Ino",
+    "series": "Naruto",
+    "url": "assets/atlas-04-01.png",
+    "crop": {
+      "x": 6,
+      "y": 1238,
+      "w": 588,
+      "h": 524
+    }
+  },
+  {
+    "id": "naruto-01-10",
+    "name": "Choji",
+    "series": "Naruto",
+    "url": "assets/atlas-04-01.png",
+    "crop": {
+      "x": 606,
+      "y": 1235,
+      "w": 588,
+      "h": 529
+    }
+  },
+  {
+    "id": "naruto-01-11",
+    "name": "Rock Lee",
+    "series": "Naruto",
+    "url": "assets/atlas-04-01.png",
+    "crop": {
+      "x": 1206,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "naruto-01-12",
+    "name": "Neji",
+    "series": "Naruto",
+    "url": "assets/atlas-04-01.png",
+    "crop": {
+      "x": 1806,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "naruto-02-01",
+    "name": "Tenten",
+    "series": "Naruto",
+    "url": "assets/atlas-04-02.png",
+    "crop": {
+      "x": 6,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "naruto-02-02",
+    "name": "Kiba e Akamaru",
+    "series": "Naruto",
+    "url": "assets/atlas-04-02.png",
+    "crop": {
+      "x": 606,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "naruto-02-03",
+    "name": "Shino",
+    "series": "Naruto",
+    "url": "assets/atlas-04-02.png",
+    "crop": {
+      "x": 1206,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "naruto-02-04",
+    "name": "Might Guy",
+    "series": "Naruto",
+    "url": "assets/atlas-04-02.png",
+    "crop": {
+      "x": 1806,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "naruto-02-05",
+    "name": "Jiraiya",
+    "series": "Naruto",
+    "url": "assets/atlas-04-02.png",
+    "crop": {
+      "x": 6,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "naruto-02-06",
+    "name": "Tsunade",
+    "series": "Naruto",
+    "url": "assets/atlas-04-02.png",
+    "crop": {
+      "x": 606,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "naruto-02-07",
+    "name": "Orochimaru",
+    "series": "Naruto",
+    "url": "assets/atlas-04-02.png",
+    "crop": {
+      "x": 1206,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "naruto-02-08",
+    "name": "Killer Bee",
+    "series": "Naruto",
+    "url": "assets/atlas-04-02.png",
+    "crop": {
+      "x": 1806,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "naruto-02-09",
+    "name": "Minato",
+    "series": "Naruto",
+    "url": "assets/atlas-04-02.png",
+    "crop": {
+      "x": 6,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "naruto-02-10",
+    "name": "Kushina",
+    "series": "Naruto",
+    "url": "assets/atlas-04-02.png",
+    "crop": {
+      "x": 606,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "naruto-02-11",
+    "name": "Konan",
+    "series": "Naruto",
+    "url": "assets/atlas-04-02.png",
+    "crop": {
+      "x": 1206,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "naruto-02-12",
+    "name": "Pain",
+    "series": "Naruto",
+    "url": "assets/atlas-04-02.png",
+    "crop": {
+      "x": 1806,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "naruto-03-01",
+    "name": "Madara",
+    "series": "Naruto",
+    "url": "assets/atlas-04-03.png",
+    "crop": {
+      "x": 6,
+      "y": 39,
+      "w": 588,
+      "h": 522
+    }
+  },
+  {
+    "id": "naruto-03-02",
+    "name": "Obito",
+    "series": "Naruto",
+    "url": "assets/atlas-04-03.png",
+    "crop": {
+      "x": 606,
+      "y": 28,
+      "w": 588,
+      "h": 543
+    }
+  },
+  {
+    "id": "naruto-03-03",
+    "name": "Deidara",
+    "series": "Naruto",
+    "url": "assets/atlas-04-03.png",
+    "crop": {
+      "x": 1206,
+      "y": 36,
+      "w": 588,
+      "h": 528
+    }
+  },
+  {
+    "id": "naruto-03-04",
+    "name": "Sasori",
+    "series": "Naruto",
+    "url": "assets/atlas-04-03.png",
+    "crop": {
+      "x": 1806,
+      "y": 36,
+      "w": 588,
+      "h": 527
+    }
+  },
+  {
+    "id": "naruto-03-05",
+    "name": "Hidan",
+    "series": "Naruto",
+    "url": "assets/atlas-04-03.png",
+    "crop": {
+      "x": 6,
+      "y": 647,
+      "w": 588,
+      "h": 506
+    }
+  },
+  {
+    "id": "naruto-03-06",
+    "name": "Kakuzu",
+    "series": "Naruto",
+    "url": "assets/atlas-04-03.png",
+    "crop": {
+      "x": 606,
+      "y": 636,
+      "w": 588,
+      "h": 527
+    }
+  },
+  {
+    "id": "naruto-03-07",
+    "name": "Kisame",
+    "series": "Naruto",
+    "url": "assets/atlas-04-03.png",
+    "crop": {
+      "x": 1206,
+      "y": 643,
+      "w": 588,
+      "h": 513
+    }
+  },
+  {
+    "id": "naruto-03-08",
+    "name": "Nagato",
+    "series": "Naruto",
+    "url": "assets/atlas-04-03.png",
+    "crop": {
+      "x": 1806,
+      "y": 644,
+      "w": 588,
+      "h": 511
+    }
+  },
+  {
+    "id": "naruto-03-09",
+    "name": "Yahiko",
+    "series": "Naruto",
+    "url": "assets/atlas-04-03.png",
+    "crop": {
+      "x": 6,
+      "y": 1241,
+      "w": 588,
+      "h": 517
+    }
+  },
+  {
+    "id": "naruto-03-10",
+    "name": "Temari",
+    "series": "Naruto",
+    "url": "assets/atlas-04-03.png",
+    "crop": {
+      "x": 606,
+      "y": 1231,
+      "w": 588,
+      "h": 538
+    }
+  },
+  {
+    "id": "naruto-03-11",
+    "name": "Kankuro",
+    "series": "Naruto",
+    "url": "assets/atlas-04-03.png",
+    "crop": {
+      "x": 1206,
+      "y": 1238,
+      "w": 588,
+      "h": 524
+    }
+  },
+  {
+    "id": "naruto-03-12",
+    "name": "Sai",
+    "series": "Naruto",
+    "url": "assets/atlas-04-03.png",
+    "crop": {
+      "x": 1806,
+      "y": 1239,
+      "w": 588,
+      "h": 522
+    }
+  },
+  {
+    "id": "naruto-04-01",
+    "name": "Naruto: rospo",
+    "series": "Naruto",
+    "url": "assets/atlas-04-04.png",
+    "crop": {
+      "x": 6,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "naruto-04-02",
+    "name": "Sasuke: luna",
+    "series": "Naruto",
+    "url": "assets/atlas-04-04.png",
+    "crop": {
+      "x": 606,
+      "y": 33,
+      "w": 588,
+      "h": 534
+    }
+  },
+  {
+    "id": "naruto-04-03",
+    "name": "Sakura: cura",
+    "series": "Naruto",
+    "url": "assets/atlas-04-04.png",
+    "crop": {
+      "x": 1206,
+      "y": 34,
+      "w": 588,
+      "h": 531
+    }
+  },
+  {
+    "id": "naruto-04-04",
+    "name": "Hinata: girasole",
+    "series": "Naruto",
+    "url": "assets/atlas-04-04.png",
+    "crop": {
+      "x": 1806,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "naruto-04-05",
+    "name": "Kakashi: cane",
+    "series": "Naruto",
+    "url": "assets/atlas-04-04.png",
+    "crop": {
+      "x": 6,
+      "y": 645,
+      "w": 588,
+      "h": 509
+    }
+  },
+  {
+    "id": "naruto-04-06",
+    "name": "Gaara: deserto",
+    "series": "Naruto",
+    "url": "assets/atlas-04-04.png",
+    "crop": {
+      "x": 606,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "naruto-04-07",
+    "name": "Rock Lee: allenamento",
+    "series": "Naruto",
+    "url": "assets/atlas-04-04.png",
+    "crop": {
+      "x": 1206,
+      "y": 641,
+      "w": 588,
+      "h": 518
+    }
+  },
+  {
+    "id": "dragon-ball-01-01",
+    "name": "Goku: Kamehameha",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-01.png",
+    "crop": {
+      "x": 6,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "dragon-ball-01-02",
+    "name": "Vegeta: energia",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-01.png",
+    "crop": {
+      "x": 606,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "dragon-ball-01-03",
+    "name": "Gohan: spada",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-01.png",
+    "crop": {
+      "x": 1206,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "dragon-ball-01-04",
+    "name": "Piccolo: meditazione",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-01.png",
+    "crop": {
+      "x": 1806,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "dragon-ball-01-05",
+    "name": "Trunks: spada",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-01.png",
+    "crop": {
+      "x": 6,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "dragon-ball-01-06",
+    "name": "Bulma: macchina",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-01.png",
+    "crop": {
+      "x": 606,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "dragon-ball-01-07",
+    "name": "Krillin: allenamento",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-01.png",
+    "crop": {
+      "x": 1206,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "dragon-ball-01-08",
+    "name": "Chi Chi",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-01.png",
+    "crop": {
+      "x": 1806,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "dragon-ball-01-09",
+    "name": "Maestro Muten",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-01.png",
+    "crop": {
+      "x": 6,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "dragon-ball-01-10",
+    "name": "Yamcha",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-01.png",
+    "crop": {
+      "x": 606,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "dragon-ball-01-11",
+    "name": "Tenshinhan",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-01.png",
+    "crop": {
+      "x": 1206,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "dragon-ball-01-12",
+    "name": "Jiaozi",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-01.png",
+    "crop": {
+      "x": 1806,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "dragon-ball-02-01",
+    "name": "C-18",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-02.png",
+    "crop": {
+      "x": 6,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "dragon-ball-02-02",
+    "name": "C-17",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-02.png",
+    "crop": {
+      "x": 606,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "dragon-ball-02-03",
+    "name": "Freezer",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-02.png",
+    "crop": {
+      "x": 1206,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "dragon-ball-02-04",
+    "name": "Cell",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-02.png",
+    "crop": {
+      "x": 1806,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "dragon-ball-02-05",
+    "name": "Majin Bu",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-02.png",
+    "crop": {
+      "x": 6,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "dragon-ball-02-06",
+    "name": "Beerus",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-02.png",
+    "crop": {
+      "x": 606,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "dragon-ball-02-07",
+    "name": "Whis",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-02.png",
+    "crop": {
+      "x": 1206,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "dragon-ball-02-08",
+    "name": "Broly",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-02.png",
+    "crop": {
+      "x": 1806,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "dragon-ball-02-09",
+    "name": "Bardock",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-02.png",
+    "crop": {
+      "x": 6,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "dragon-ball-02-10",
+    "name": "Radish",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-02.png",
+    "crop": {
+      "x": 606,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "dragon-ball-02-11",
+    "name": "Nappa",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-02.png",
+    "crop": {
+      "x": 1206,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "dragon-ball-02-12",
+    "name": "Re Kaio",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-02.png",
+    "crop": {
+      "x": 1806,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "dragon-ball-03-01",
+    "name": "Goku Super Saiyan",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-03.png",
+    "crop": {
+      "x": 6,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "dragon-ball-03-02",
+    "name": "Vegeta Super Saiyan Blu",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-03.png",
+    "crop": {
+      "x": 606,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "dragon-ball-03-03",
+    "name": "Gohan: studio",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-03.png",
+    "crop": {
+      "x": 1206,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "dragon-ball-03-04",
+    "name": "Goten",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-03.png",
+    "crop": {
+      "x": 1806,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "dragon-ball-03-05",
+    "name": "Trunks bambino",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-03.png",
+    "crop": {
+      "x": 6,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "dragon-ball-03-06",
+    "name": "Pan",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-03.png",
+    "crop": {
+      "x": 606,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "dragon-ball-03-07",
+    "name": "Videl",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-03.png",
+    "crop": {
+      "x": 1206,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "dragon-ball-03-08",
+    "name": "Nonno Gohan",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-03.png",
+    "crop": {
+      "x": 1806,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "dragon-ball-03-09",
+    "name": "Trunks del futuro",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-03.png",
+    "crop": {
+      "x": 6,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "dragon-ball-03-10",
+    "name": "Shenron",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-03.png",
+    "crop": {
+      "x": 606,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "dragon-ball-03-11",
+    "name": "C-16",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-03.png",
+    "crop": {
+      "x": 1206,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "dragon-ball-03-12",
+    "name": "Gotenks",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-03.png",
+    "crop": {
+      "x": 1806,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "dragon-ball-04-01",
+    "name": "Goku e Vegeta",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-04.png",
+    "crop": {
+      "x": 6,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "dragon-ball-04-02",
+    "name": "Goku e Gohan",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-04.png",
+    "crop": {
+      "x": 606,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "dragon-ball-04-03",
+    "name": "Bulma: moto",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-04.png",
+    "crop": {
+      "x": 1206,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "dragon-ball-04-04",
+    "name": "Piccolo e Gohan",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-04.png",
+    "crop": {
+      "x": 1806,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "dragon-ball-04-05",
+    "name": "Krillin e C-18",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-04.png",
+    "crop": {
+      "x": 6,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "dragon-ball-04-06",
+    "name": "Goten e Trunks",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-04.png",
+    "crop": {
+      "x": 606,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "dragon-ball-04-07",
+    "name": "Vegeta e Bulma",
+    "series": "Dragon Ball",
+    "url": "assets/atlas-05-04.png",
+    "crop": {
+      "x": 1206,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "demon-slayer-01-01",
+    "name": "Tanjiro: respiro dell'acqua",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-01.png",
+    "crop": {
+      "x": 6,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "demon-slayer-01-02",
+    "name": "Nezuko: fiori",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-01.png",
+    "crop": {
+      "x": 606,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "demon-slayer-01-03",
+    "name": "Zenitsu: fulmine",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-01.png",
+    "crop": {
+      "x": 1206,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "demon-slayer-01-04",
+    "name": "Inosuke: maschera",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-01.png",
+    "crop": {
+      "x": 1806,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "demon-slayer-01-05",
+    "name": "Rengoku: fiamma",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-01.png",
+    "crop": {
+      "x": 6,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "demon-slayer-01-06",
+    "name": "Shinobu: farfalle",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-01.png",
+    "crop": {
+      "x": 606,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "demon-slayer-01-07",
+    "name": "Giyu: onde",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-01.png",
+    "crop": {
+      "x": 1206,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "demon-slayer-01-08",
+    "name": "Kanao Tsuyuri",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-01.png",
+    "crop": {
+      "x": 1806,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "demon-slayer-01-09",
+    "name": "Genya Shinazugawa",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-01.png",
+    "crop": {
+      "x": 6,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "demon-slayer-01-10",
+    "name": "Mitsuri Kanroji",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-01.png",
+    "crop": {
+      "x": 606,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "demon-slayer-01-11",
+    "name": "Obanai Iguro",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-01.png",
+    "crop": {
+      "x": 1206,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "demon-slayer-01-12",
+    "name": "Tengen Uzui",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-01.png",
+    "crop": {
+      "x": 1806,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "demon-slayer-02-01",
+    "name": "Muichiro Tokito",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-02.png",
+    "crop": {
+      "x": 6,
+      "y": 35,
+      "w": 588,
+      "h": 529
+    }
+  },
+  {
+    "id": "demon-slayer-02-02",
+    "name": "Gyomei Himejima",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-02.png",
+    "crop": {
+      "x": 606,
+      "y": 30,
+      "w": 588,
+      "h": 539
+    }
+  },
+  {
+    "id": "demon-slayer-02-03",
+    "name": "Sanemi Shinazugawa",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-02.png",
+    "crop": {
+      "x": 1206,
+      "y": 35,
+      "w": 588,
+      "h": 530
+    }
+  },
+  {
+    "id": "demon-slayer-02-04",
+    "name": "Kagaya Ubuyashiki",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-02.png",
+    "crop": {
+      "x": 1806,
+      "y": 35,
+      "w": 588,
+      "h": 529
+    }
+  },
+  {
+    "id": "demon-slayer-02-05",
+    "name": "Aoi Kanzaki",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-02.png",
+    "crop": {
+      "x": 6,
+      "y": 649,
+      "w": 588,
+      "h": 502
+    }
+  },
+  {
+    "id": "demon-slayer-02-06",
+    "name": "Sakonji Urokodaki",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-02.png",
+    "crop": {
+      "x": 606,
+      "y": 644,
+      "w": 588,
+      "h": 511
+    }
+  },
+  {
+    "id": "demon-slayer-02-07",
+    "name": "Sabito",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-02.png",
+    "crop": {
+      "x": 1206,
+      "y": 648,
+      "w": 588,
+      "h": 503
+    }
+  },
+  {
+    "id": "demon-slayer-02-08",
+    "name": "Makomo",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-02.png",
+    "crop": {
+      "x": 1806,
+      "y": 649,
+      "w": 588,
+      "h": 502
+    }
+  },
+  {
+    "id": "demon-slayer-02-09",
+    "name": "Tamayo",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-02.png",
+    "crop": {
+      "x": 6,
+      "y": 1235,
+      "w": 588,
+      "h": 530
+    }
+  },
+  {
+    "id": "demon-slayer-02-10",
+    "name": "Yushiro",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-02.png",
+    "crop": {
+      "x": 606,
+      "y": 1230,
+      "w": 588,
+      "h": 540
+    }
+  },
+  {
+    "id": "demon-slayer-02-11",
+    "name": "Muzan Kibutsuji",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-02.png",
+    "crop": {
+      "x": 1206,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "demon-slayer-02-12",
+    "name": "Akaza",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-02.png",
+    "crop": {
+      "x": 1806,
+      "y": 1235,
+      "w": 588,
+      "h": 530
+    }
+  },
+  {
+    "id": "demon-slayer-03-01",
+    "name": "Daki",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-03.png",
+    "crop": {
+      "x": 6,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "demon-slayer-03-02",
+    "name": "Gyutaro",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-03.png",
+    "crop": {
+      "x": 606,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "demon-slayer-03-03",
+    "name": "Doma",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-03.png",
+    "crop": {
+      "x": 1206,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "demon-slayer-03-04",
+    "name": "Kokushibo",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-03.png",
+    "crop": {
+      "x": 1806,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "demon-slayer-03-05",
+    "name": "Hantengu",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-03.png",
+    "crop": {
+      "x": 6,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "demon-slayer-03-06",
+    "name": "Gyokko",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-03.png",
+    "crop": {
+      "x": 606,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "demon-slayer-03-07",
+    "name": "Rui",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-03.png",
+    "crop": {
+      "x": 1206,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "demon-slayer-03-08",
+    "name": "Enmu",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-03.png",
+    "crop": {
+      "x": 1806,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "demon-slayer-03-09",
+    "name": "Tanjiro: sentiero",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-03.png",
+    "crop": {
+      "x": 6,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "demon-slayer-03-10",
+    "name": "Nezuko: lucciole",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-03.png",
+    "crop": {
+      "x": 606,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "demon-slayer-03-11",
+    "name": "Zenitsu: passero",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-03.png",
+    "crop": {
+      "x": 1206,
+      "y": 1234,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "demon-slayer-03-12",
+    "name": "Inosuke: albero",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-03.png",
+    "crop": {
+      "x": 1806,
+      "y": 1239,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "demon-slayer-04-01",
+    "name": "Tanjiro e Nezuko",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-04.png",
+    "crop": {
+      "x": 6,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "demon-slayer-04-02",
+    "name": "Zenitsu: riposo",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-04.png",
+    "crop": {
+      "x": 606,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "demon-slayer-04-03",
+    "name": "Inosuke: falò",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-04.png",
+    "crop": {
+      "x": 1206,
+      "y": 34,
+      "w": 588,
+      "h": 532
+    }
+  },
+  {
+    "id": "demon-slayer-04-04",
+    "name": "Rengoku: treno",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-04.png",
+    "crop": {
+      "x": 1806,
+      "y": 39,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "demon-slayer-04-05",
+    "name": "Shinobu: erbe",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-04.png",
+    "crop": {
+      "x": 6,
+      "y": 645,
+      "w": 588,
+      "h": 510
+    }
+  },
+  {
+    "id": "demon-slayer-04-06",
+    "name": "Giyu: fiume",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-04.png",
+    "crop": {
+      "x": 606,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  },
+  {
+    "id": "demon-slayer-04-07",
+    "name": "Mitsuri: pranzo",
+    "series": "Demon Slayer",
+    "url": "assets/atlas-06-04.png",
+    "crop": {
+      "x": 1206,
+      "y": 639,
+      "w": 588,
+      "h": 521
+    }
+  }
+]
